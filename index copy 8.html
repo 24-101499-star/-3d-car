@@ -17,7 +17,7 @@
         <img src="img/Abdeen.svg" alt="logo">
 
         <ul>
-            <li><a id="home" href="http://127.0.0.1:5500/index.html"></a></li>
+            <li><a id="home" href="index.html"></a></li>
             <li><a id="Gallery" href="#"></a></li>
             <li><a id="Our Heritage" href="#"></a></li>
             <li><a id="Contact Us" href="#"></a></li>
@@ -31,20 +31,20 @@
  <section class="s-13">
   
 
-
-  <div class="h-d">
-  <model-viewer 
-      src="1965_ford_mustang_shelby_gt350.glb" 
-      ar 
-      ar-modes="webxr scene-viewer quick-look" 
-      camera-controls 
-      tone-mapping="neutral" 
-      poster="poster.webp" 
-      shadow-intensity="3" 
+<div class="h-d">
+  <model-viewer
+      src="1965_ford_mustang_shelby_gt350.glb"
+      ar
+      ar-modes="webxr scene-viewer quick-look"
+      camera-controls
+      interaction-prompt="none"
+      tone-mapping="neutral"
+      poster="poster.webp"
+      shadow-intensity="3"
       auto-rotate
       rotation-per-second="25deg"
       orientation="0deg 0deg -1deg"
-   camera-target=" auto"
+      camera-target="auto"
       camera-orbit="0deg 85deg auto"
       min-field-of-view="30deg">
       <div class="progress-bar hide" slot="progress-bar">
@@ -70,7 +70,7 @@
 
         
                <div class="i-f">
-                <img src="img/Group 15.svg" alt="icon">
+                <img loading="lazy" decoding="async" src="img/Group 15.svg" alt="icon">
 
              <h5>YEAR:</h5>
              <p>1964</p>
@@ -78,7 +78,7 @@
 
                
                <div class="i-f">
-                <img src="img/Group 16.svg" alt="icon">
+                <img loading="lazy" decoding="async" src="img/Group 16.svg" alt="icon">
 
              <h5>ENGINE:</h5>
              <p>4.0L INLINE-6</p>
@@ -87,7 +87,7 @@
 
 
                    <div class="i-f">
-                <img src="img/Group 17.svg" alt="icon">
+                <img loading="lazy" decoding="async" src="img/Group 17.svg" alt="icon">
 
              <h5>Gears:</h5>
              <p>5-SPD MANUAL</p>
@@ -96,13 +96,15 @@
 
 
                    <div class="i-f">
-                <img src="img/Group 18.svg" alt="icon">
+                <img loading="lazy" decoding="async" src="img/Group 18.svg" alt="icon">
 
              <h5> STYLE:</h5>
              <p>CLS GT COUPE</p>
                </div>
 
-</div>
+    <button type="button" class="ar-btn"><img loading="lazy" decoding="async" src="img/Vector.svg" alt=""> View in AR</button>
+    <p class="ar-msg" role="status" hidden>AR works on supported phones and tablets.</p>
+    </div>
                
     </div>
 
@@ -111,7 +113,7 @@
  </div>
 
 <!-- <img class="imgggf"
- src="Rectangle 25 (1).jpg" alt=""> -->
+ src="Rectangle 25 (1).webp" alt=""> -->
 
 
 
@@ -142,5 +144,7 @@
         document.getElementById("btn-story").innerHTML = "EXPLORE THE STORY";
         
     </script>
+    <script src="nav.js"></script>
+    <script src="car-page.js"></script>
 </body>
 </html>

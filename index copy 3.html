@@ -17,7 +17,7 @@
         <img src="img/Abdeen.svg" alt="logo">
 
         <ul>
-            <li><a id="home" href="http://127.0.0.1:5500/index.html"></a></li>
+            <li><a id="home" href="index.html"></a></li>
             <li><a id="Gallery" href="#"></a></li>
             <li><a id="Our Heritage" href="#"></a></li>
             <li><a id="Contact Us" href="#"></a></li>
@@ -31,30 +31,24 @@
  <section class="s-13">
   
 
-
- <div class="h-d">
-
-    <model-viewer 
-        src="jaguar_mk2_1962__low_polygon.glb" 
-        poster="poster.webp" 
-        ar 
-        ar-modes="scene-viewer webxr quick-look" 
-        camera-controls 
-        tone-mapping="neutral" 
-        shadow-intensity="3.5"
-        shadow-softness="1"
-        bounds="tight"
-        camera-target="m auto"
-        camera-orbit="0deg 80deg auto"
-        auto-rotate
-        rotation-per-second="18deg"
-        min-field-of-view="25deg">
-        
-        
-        <div id="ar-prompt">
-            <img src="https://modelviewer.dev/shared-assets/icons/hand.png" alt="AR Prompt">
-        </div>
-    </model-viewer>
+<div class="h-d">
+  <model-viewer
+      src="jaguar_mk2_1962__low_polygon.glb"
+      poster="poster.webp"
+      ar
+      ar-modes="webxr scene-viewer quick-look"
+      camera-controls
+      interaction-prompt="none"
+      tone-mapping="neutral"
+      shadow-intensity="3.5"
+      shadow-softness="1"
+      bounds="tight"
+      camera-target="auto"
+      camera-orbit="0deg 80deg auto"
+      auto-rotate
+      rotation-per-second="18deg"
+      min-field-of-view="25deg">
+  </model-viewer>
 </div>
 
 </div> 
@@ -62,7 +56,7 @@
     <div  class=" info">
                <h1>Jaguar Mark 2 </h1>
             
-   <p>A SYMBOL OF BRITISH  ELEGANCE<br>AND CLASSIC PERFORMANCE</p>
+   <p>A SYMBOL OF BRITISH  ELEGANCE <br>AND CLASSIC PERFORMANCE</p>
 
 
 
@@ -70,7 +64,7 @@
 
         
                <div class="i-f">
-                <img src="img/Group 15.svg" alt="icon">
+                <img loading="lazy" decoding="async" src="img/Group 15.svg" alt="icon">
 
              <h5>YEAR:</h5>
              <p>1962</p>
@@ -83,7 +77,7 @@
 
                
                <div class="i-f">
-                <img src="img/Group 16.svg" alt="icon">
+                <img loading="lazy" decoding="async" src="img/Group 16.svg" alt="icon">
 
              <h5>ENGINE:</h5>
              <p>3.8L INLINE-6</p>
@@ -92,7 +86,7 @@
 
 
                    <div class="i-f">
-                <img src="img/Group 17.svg" alt="icon">
+                <img loading="lazy" decoding="async" src="img/Group 17.svg" alt="icon">
 
              <h5>Gears:</h5>
              <p>4-SPD MANUAL</p>
@@ -101,13 +95,15 @@
 
 
                    <div class="i-f">
-                <img src="img/Group 18.svg" alt="icon">
+                <img loading="lazy" decoding="async" src="img/Group 18.svg" alt="icon">
 
              <h5> STYLE:</h5>
              <p>CLS LUX SEDAN</p>
                </div>
 
-</div>
+    <button type="button" class="ar-btn"><img loading="lazy" decoding="async" src="img/Vector.svg" alt=""> View in AR</button>
+    <p class="ar-msg" role="status" hidden>AR works on supported phones and tablets.</p>
+    </div>
                
     </div>
 
@@ -116,7 +112,7 @@
  </div>
 
 <!-- <img class="imgggf"
- src="Rectangle 25 (1).jpg" alt=""> -->
+ src="Rectangle 25 (1).webp" alt=""> -->
 
 
 
@@ -147,5 +143,7 @@
         document.getElementById("btn-story").innerHTML = "EXPLORE THE STORY";
         
     </script>
+    <script src="nav.js"></script>
+    <script src="car-page.js"></script>
 </body>
 </html>
